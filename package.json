@@ -1,0 +1,27 @@
+{
+  "name": "political-program-scorer",
+  "version": "1.0.0",
+  "description": "CLI tool to analyze and score political programs using Claude AI",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "score-program": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx tsx src/index.ts"
+  },
+  "keywords": ["politics", "ai", "analysis", "claude", "election"],
+  "author": "Liftof",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "commander": "^13.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.7.0"
+  }
+}

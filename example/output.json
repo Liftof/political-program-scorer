@@ -1,0 +1,69 @@
+{
+  "name": "Jane Smith",
+  "party": "Progressive Alliance",
+  "globalScore": 7.1,
+  "scores": {
+    "coherence": 7.5,
+    "soundness": 7.0,
+    "resilience": 6.5,
+    "pragmatism": 7.5,
+    "detail": 7.0
+  },
+  "thematicScores": [
+    { "theme": "Housing", "score": 7.5 },
+    { "theme": "Transport", "score": 7.0 },
+    { "theme": "Security", "score": 6.5 },
+    { "theme": "Environment", "score": 7.0 },
+    { "theme": "Budget", "score": 6.5 }
+  ],
+  "strengths": [
+    "Comprehensive budget breakdown with identified funding sources totaling €4.8B",
+    "Transport proposals are specific with timelines, costs, and measurable targets",
+    "Housing plan includes both supply (15,000 units) and demand (rent cap) measures"
+  ],
+  "weaknesses": [
+    "Debt increase of 40% raises sustainability concerns without a repayment plan",
+    "Carbon neutrality for all municipal buildings by 2035 lacks intermediate milestones",
+    "Operational savings of €800M are not detailed or broken down by department"
+  ],
+  "bestMeasures": [
+    {
+      "title": "Bike lane expansion to 400km",
+      "detail": "Specific target, costed at €180M, with physical separation requirement. Realistic timeline.",
+      "type": "costed"
+    },
+    {
+      "title": "Municipal rent guarantee fund",
+      "detail": "€50M fund addresses a real market failure. Innovative approach to protect both tenants and landlords.",
+      "type": "realistic"
+    },
+    {
+      "title": "15,000 social housing units",
+      "detail": "Clear target with identified funding (€2.5B from bonds + subsidies). Achievable at ~2,500/year.",
+      "type": "costed"
+    }
+  ],
+  "worstMeasures": [
+    {
+      "title": "Carbon neutrality for all municipal buildings by 2035",
+      "detail": "Retrofitting 5,000 buildings in 9 years is extremely ambitious. No cost estimate provided for this specific measure.",
+      "type": "unlikely"
+    },
+    {
+      "title": "€800M in operational savings",
+      "detail": "No breakdown of where savings come from. This is 16% of the total program funding with zero specifics.",
+      "type": "unrealistic"
+    }
+  ],
+  "contradictions": [
+    "Pledges to reduce emissions while significantly increasing municipal debt (more bonds = more construction activity)",
+    "Free public transit for demographics while also depending on new revenue from parking fees"
+  ],
+  "blindSpots": [
+    "Education: No proposals for schools despite demographic pressure",
+    "Culture: Completely absent from the program",
+    "Digital infrastructure: No mention of connectivity or e-government",
+    "Social services: No measures for homelessness or poverty reduction"
+  ],
+  "verdict": "A well-structured program with strong transport and housing proposals, but weakened by an ambitious environmental agenda lacking cost details and significant reliance on unspecified operational savings."
+}
